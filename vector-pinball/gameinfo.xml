@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./VectorPinball.sh</path>
+    <name>Vector Pinball</name>
+    <desc>9 mesas neón de Vector Pinball (dozingcat, GPL-3.0) recreadas en LÖVE con física Box2D para PortMaster.</desc>
+    <releasedate>20261218T000000</releasedate>
+    <developer>dozingcat / Smok</developer>
+    <publisher>Smok</publisher>
+    <genre>Pinball</genre>
+    <image>./vectorpinball/cover.png</image>
+  </game>
+</gameList>

@@ -1,0 +1,182 @@
+{ "height":30,
+ "layers":[
+        {
+         "height":30,
+         "image":"..\/..\/assets\/images\/voidplace.png",
+         "name":"parallax bg 1",
+         "opacity":1,
+         "properties":
+            {
+             "parallax anchor y":0,
+             "parallax rate x":0.75,
+             "parallax rate y":1
+            },
+         "propertytypes":
+            {
+             "parallax anchor y":"float",
+             "parallax rate x":"float",
+             "parallax rate y":"float"
+            },
+         "type":"imagelayer",
+         "visible":true,
+         "width":80,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "height":30,
+         "image":"..\/..\/assets\/images\/voidplace2.png",
+         "name":"parallax bg 2",
+         "offsetx":0,
+         "offsety":180,
+         "opacity":1,
+         "properties":
+            {
+             "parallax anchor y":1,
+             "parallax rate x":0.5,
+             "parallax rate y":0.25
+            },
+         "propertytypes":
+            {
+             "parallax anchor y":"float",
+             "parallax rate x":"float",
+             "parallax rate y":"float"
+            },
+         "type":"imagelayer",
+         "visible":true,
+         "width":80,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "height":30,
+         "image":"..\/..\/assets\/images\/voidplace3.png",
+         "name":"background",
+         "offsetx":0,
+         "offsety":180,
+         "opacity":1,
+         "type":"imagelayer",
+         "visible":true,
+         "width":80,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "height":30,
+         "name":"special",
+         "objects":[
+                {
+                 "ellipse":true,
+                 "height":0,
+                 "id":1,
+                 "name":"",
+                 "rotation":0,
+                 "type":"player start",
+                 "visible":true,
+                 "width":0,
+                 "x":16,
+                 "y":360
+                }, 
+                {
+                 "height":120,
+                 "id":4,
+                 "name":"",
+                 "rotation":0,
+                 "type":"collision",
+                 "visible":true,
+                 "width":1014,
+                 "x":0,
+                 "y":360
+                }, 
+                {
+                 "height":0,
+                 "id":5,
+                 "name":"",
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":0,
+                         "y":-120
+                        }, 
+                        {
+                         "x":66,
+                         "y":-56
+                        }, 
+                        {
+                         "x":70,
+                         "y":-46
+                        }, 
+                        {
+                         "x":116,
+                         "y":-26
+                        }, 
+                        {
+                         "x":116,
+                         "y":0
+                        }],
+                 "rotation":0,
+                 "type":"collision",
+                 "visible":true,
+                 "width":0,
+                 "x":1014,
+                 "y":480
+                }, 
+                {
+                 "height":26,
+                 "id":6,
+                 "name":"",
+                 "rotation":0,
+                 "type":"collision",
+                 "visible":true,
+                 "width":150,
+                 "x":1130,
+                 "y":454
+                }, 
+                {
+                 "gid":3,
+                 "height":64,
+                 "id":7,
+                 "name":"",
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":64,
+                 "x":1208,
+                 "y":400
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":true,
+         "width":80,
+         "x":0,
+         "y":0
+        }],
+ "nextobjectid":8,
+ "orientation":"orthogonal",
+ "properties":
+    {
+     "parallax anchor y":0
+    },
+ "propertytypes":
+    {
+     "parallax anchor y":"float"
+    },
+ "renderorder":"right-down",
+ "tileheight":16,
+ "tilesets":[
+        {
+         "firstgid":1,
+         "source":"..\/tilesets\/voidportraits.tsx.json"
+        }, 
+        {
+         "firstgid":3,
+         "source":"..\/tilesets\/maskedsun.tsx.json"
+        }],
+ "tilewidth":16,
+ "version":1,
+ "width":80
+}

@@ -1,0 +1,10 @@
+Lady Bug LÖVE remake
+Copyright (c) 2023 Bernhard Mueller
+MIT License. https://github.com/muellerberndt/ladybug-love2d
+
+Earlier Love2D work and some art: Cosimo (https://github.com/cosimo)
+Music: "8 Bit Retro Funk" by David Renda / FesliyanStudios
+Libraries bundled by the remake: anim8, push, knife, classic (their own licenses apply)
+
+Handheld launch script, fullscreen conf and gamepad shim: this port.
+Not affiliated with Universal or the official PortMaster catalogue.

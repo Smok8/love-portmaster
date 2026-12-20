@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "name": "ladybug.zip",
+  "items": [
+    "Ladybug.sh",
+    "ladybug"
+  ],
+  "items_opt": null,
+  "attr": {
+    "title": "Lady Bug",
+    "desc": "Ready-to-run LÖVE remake of the 1981 Lady Bug maze arcade. Spin the gates, eat the garden, trap the bugs and light EXTRA and SPECIAL. Uses the PortMaster LÖVE 11.5 runtime.",
+    "inst": "Ready to run. Drop ladybug-portmaster-v2.zip in the PortMaster autoinstall folder and launch PortMaster. D-pad/stick move, A confirm, B back/records, Select+Start exit.",
+    "genres": [
+      "arcade"
+    ],
+    "porter": [
+      "Smok"
+    ],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [
+      "analog_1"
+    ],
+    "arch": [
+      "aarch64",
+      "x86_64"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Ladybug.sh</path>
+    <name>Lady Bug</name>
+    <desc>Maze arcade. Spin the gates so the bugs can't reach you, eat the garden, and light up SPECIAL and EXTRA. Open-source LÖVE remake by Bernhard Mueller.</desc>
+    <releasedate>20231201T000000</releasedate>
+    <developer>Bernhard Mueller</developer>
+    <publisher>Port</publisher>
+    <genre>Arcade</genre>
+    <image>./ladybug/cover.png</image>
+  </game>
+</gameList>

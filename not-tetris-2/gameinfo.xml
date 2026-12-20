@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./NotTetris2.sh</path>
+    <name>Not Tetris 2</name>
+    <desc>Tetris with physics and free rotation by Stabyourself. Pieces tumble and pile up for real.</desc>
+    <releasedate>20110801T000000</releasedate>
+    <developer>Stabyourself</developer>
+    <publisher>Smok</publisher>
+    <genre>Puzzle</genre>
+    <image>./nottetris2/cover.png</image>
+  </game>
+</gameList>

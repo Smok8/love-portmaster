@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./NeonPhase.sh</path>
+    <name>NEON PHASE</name>
+    <desc>Plataformas de exploración de Eevee y GlitchedPuppet: Kid Neon busca sus llaves en un patio abandonado del Floraverse, con la ayuda de Chip.</desc>
+    <releasedate>20170101T000000</releasedate>
+    <developer>Eevee y GlitchedPuppet</developer>
+    <publisher>Port</publisher>
+    <genre>Platformer</genre>
+    <image>./neonphase/cover.png</image>
+  </game>
+</gameList>

@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "flashblip.zip",
+  "items": ["FlashBlip.sh", "flashblip"],
+  "items_opt": [],
+  "attr": {
+    "title": "FLASH-BLIP",
+    "desc": "Fast-paced geometric dodge-and-survive by plinkr: blip from point to point, dodge the orbiting obstacles, ping for powerups. Endless mode plus 100 arcade levels, procedural music, no external assets. LÖVE 11.5, ready to run with the PortMaster runtime. MIT license, see licenses.",
+    "inst": "Ready to run. A blip/confirm, B ping/back, X ping, Y restart, D-pad/stick menus, Start pause, Select+Start exit. 360x480 pillarboxed in 640x480. Offline: local hi scores only.",
+    "genres": ["arcade"],
+    "porter": ["Smok"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64", "x86_64"]
+  }
+}

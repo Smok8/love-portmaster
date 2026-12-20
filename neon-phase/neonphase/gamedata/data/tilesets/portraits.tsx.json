@@ -1,0 +1,121 @@
+{ "columns":1,
+ "image":"..\/..\/assets\/images\/portraits.png",
+ "imageheight":1040,
+ "imagewidth":80,
+ "margin":0,
+ "name":"portraits",
+ "spacing":0,
+ "tilecount":13,
+ "tileheight":80,
+ "tileproperties":
+    {
+     "0":
+        {
+         "sprite name":"kid neon portrait\/default"
+        },
+     "1":
+        {
+         "sprite name":"chip portrait\/default"
+        },
+     "10":
+        {
+         "sprite name":"smiley portrait\/default"
+        },
+     "11":
+        {
+         "sprite name":"electroskunk 2 portrait\/default"
+        },
+     "12":
+        {
+         "sprite name":"electroskunk portrait\/default"
+        },
+     "2":
+        {
+         "sprite name":"purrl portrait\/default"
+        },
+     "3":
+        {
+         "sprite name":"radio goat portrait\/default"
+        },
+     "4":
+        {
+         "sprite name":"stoplight cat portrait\/default"
+        },
+     "5":
+        {
+         "sprite name":"nyapo-ion portrait\/default"
+        },
+     "6":
+        {
+         "sprite name":"iridd portrait\/default"
+        },
+     "7":
+        {
+         "sprite name":"magnet goat portrait\/default"
+        },
+     "8":
+        {
+         "sprite name":"anise portrait\/default"
+        },
+     "9":
+        {
+         "sprite name":"twig portrait\/default"
+        }
+    },
+ "tilepropertytypes":
+    {
+     "0":
+        {
+         "sprite name":"string"
+        },
+     "1":
+        {
+         "sprite name":"string"
+        },
+     "10":
+        {
+         "sprite name":"string"
+        },
+     "11":
+        {
+         "sprite name":"string"
+        },
+     "12":
+        {
+         "sprite name":"string"
+        },
+     "2":
+        {
+         "sprite name":"string"
+        },
+     "3":
+        {
+         "sprite name":"string"
+        },
+     "4":
+        {
+         "sprite name":"string"
+        },
+     "5":
+        {
+         "sprite name":"string"
+        },
+     "6":
+        {
+         "sprite name":"string"
+        },
+     "7":
+        {
+         "sprite name":"string"
+        },
+     "8":
+        {
+         "sprite name":"string"
+        },
+     "9":
+        {
+         "sprite name":"string"
+        }
+    },
+ "tilewidth":80
+}

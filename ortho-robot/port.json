@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "orthorobot.zip",
+  "items": ["OrthoRobot.sh", "orthorobot"],
+  "items_opt": [],
+  "attr": {
+    "title": "Ortho Robot",
+    "desc": "Perspective puzzle by Stabyourself: rotate the view to walk without depth and recharge the robot across 16 levels. Spanish menus, LÖVE 11.5, ready to run with the PortMaster runtime.",
+    "inst": "Ready to run. Left stick cursor in menus, A click/confirm, D-pad move, left stick rotate view in game, B/Start pause, Select+Start exit.",
+    "genres": ["puzzle"],
+    "porter": ["Smok"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": ["analog_1"],
+    "arch": ["aarch64", "x86_64"]
+  }
+}

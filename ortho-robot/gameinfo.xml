@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./OrthoRobot.sh</path>
+    <name>Ortho Robot</name>
+    <desc>Puzzle de perspectiva de Stabyourself: gira la vista para andar sin profundidad y recarga el robot en 16 niveles. Menús en español.</desc>
+    <releasedate>20110101T000000</releasedate>
+    <developer>Stabyourself (Maurice Guégan)</developer>
+    <publisher>Port</publisher>
+    <genre>Puzzle</genre>
+    <image>./orthorobot/cover.png</image>
+  </game>
+</gameList>

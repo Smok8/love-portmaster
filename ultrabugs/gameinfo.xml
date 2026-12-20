@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./UltraBugs.sh</path>
+    <name>UltraBugs</name>
+    <desc>Táctica por turnos de Diego Barbera: tres marines espaciales dentro de la colonia de bichos gigantes, a por la reina en el nivel siete.</desc>
+    <releasedate>20211201T000000</releasedate>
+    <developer>Diego Barbera (dbrabera)</developer>
+    <publisher>Port</publisher>
+    <genre>Strategy</genre>
+    <image>./ultrabugs/cover.png</image>
+  </game>
+</gameList>

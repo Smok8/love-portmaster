@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Sienna.sh</path>
+    <name>Sienna</name>
+    <desc>Plataformas de un solo botón de Simon Larsen (Tangram Games): corre, salta y haz wall jumps con la gata Sienna en 9 niveles.</desc>
+    <releasedate>20140101T000000</releasedate>
+    <developer>Simon Larsen (Tangram Games)</developer>
+    <publisher>Port</publisher>
+    <genre>Platformer</genre>
+    <image>./sienna/cover.png</image>
+  </game>
+</gameList>

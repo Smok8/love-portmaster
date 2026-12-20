@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "nottetris2.zip",
+  "items": ["NotTetris2.sh", "nottetris2"],
+  "items_opt": [],
+  "attr": {
+    "title": "Not Tetris 2",
+    "desc": "Tetris with real physics and free rotation by Stabyourself. Pieces fall, tumble and pile up; clear lines by covering them. LÖVE 11.5, ready to run with the PortMaster runtime.",
+    "inst": "Ready to run. D-pad/left stick move and drop, A/X rotate, B back, Start pause/confirm, Select+Start exit.",
+    "genres": ["puzzle"],
+    "porter": ["Smok"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": ["analog_1"],
+    "arch": ["aarch64", "x86_64"]
+  }
+}

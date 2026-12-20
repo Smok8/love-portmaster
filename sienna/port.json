@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "sienna.zip",
+  "items": ["Sienna.sh", "sienna"],
+  "items_opt": [],
+  "attr": {
+    "title": "Sienna",
+    "desc": "Fast-paced one-button platformer by Simon Larsen (Tangram Games): run, jump and wall-jump as Sienna the cat through 9 levels. LÖVE 11.5, ready to run with the PortMaster runtime. Non-commercial assets/music, see licenses.",
+    "inst": "Ready to run. A jump (hold for higher) / confirm, B back to checkpoint, X/Y pause, D-pad/stick menus, Start restart level, Select+Start exit.",
+    "genres": ["platformer"],
+    "porter": ["Smok"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64", "x86_64"]
+  }
+}
