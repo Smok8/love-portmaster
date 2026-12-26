@@ -10,3 +10,5 @@
 | FLASH-BLIP v1 | `flashblip-portmaster-v1.zip` (243401 bytes) | `0a0e4c665e9f37ccd1ef8647c16baba0` |
 | UltraBugs v1 | `ultrabugs-portmaster-v1.zip` (79080 bytes) | `64ac85dd2558703acad0795415748e44` |
 | Vector Pinball v2 | `vectorpinball-portmaster-v2.zip` (112749 bytes) | `8af14d6118250b7383188716e720d832` |
+| Duck Marines v1 EN | `duckmarines-portmaster-v1.zip` (17791274 bytes) | `155c92cd90e3a967c25c4eb4687849b8` |
+| Duck Marines v1 ES | `duckmarines-portmaster-v1-es.zip` (17795416 bytes) | `a894a7c246009404b2ff73ea83aa4376` |

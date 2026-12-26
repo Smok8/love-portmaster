@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "duckmarines-portmaster-v1.zip",
+  "items": ["DuckMarines.sh", "duckmarines"],
+  "items_opt": [],
+  "attr": {
+    "title": "Duck Marines",
+    "desc": "Free ChuChu Rocket remake by Tangram Games: guide ducks to your submarine with arrows and deflect predators. You against 3 CPU bots (AI level per slot), 20 maps, events and minigames. Libre fork by glitchapp (LOVE 11) with CC music replacing the original NC-ND tracks. Code zlib, assets CC BY-SA 4.0.",
+    "inst": "Ready to run. Left stick/D-pad cursor, A confirm/click, arrows by physical position: X up, A right, B down, Y left. Start pause, Select+Start exit. 700x442 letterboxed in 640x480. Offline, solo vs bots.",
+    "genres": ["arcade", "puzzle"],
+    "porter": ["Smok"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64", "x86_64"]
+  }
+}

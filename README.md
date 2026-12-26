@@ -18,6 +18,7 @@ licencia clara no se publican.
 |---|---|---|---|
 | ![Lady Bug](screenshots/ladybug.jpg) | ![Not Tetris 2](screenshots/not-tetris-2.png) | ![Ortho Robot](screenshots/ortho-robot.png) | ![Sienna](screenshots/sienna.png) |
 | ![NEON PHASE](screenshots/neon-phase.png) | ![FLASH-BLIP](screenshots/flash-blip.png) | ![UltraBugs](screenshots/ultrabugs.png) | ![Vector Pinball](screenshots/vector-pinball.png) |
+| ![Duck Marines](screenshots/duck-marines.png) | | | |
 
 ## 🎮 Los juegos
 
@@ -31,11 +32,12 @@ licencia clara no se publican.
 | [FLASH-BLIP](flash-blip/README.md) | v1 | Esquiva geométrica de plinkr: Endless y Arcade de 100 niveles. | MIT | [zip](../../releases/tag/flash-blip-v1) |
 | [UltraBugs](ultrabugs/README.md) | v1 | Táctica por turnos contra bichos gigantes, cursor virtual con mando. | GPLv3 / CC BY-NC-SA 4.0 | [zip](../../releases/tag/ultrabugs-v1) |
 | [Vector Pinball](vector-pinball/README.md) | v2 | Recreación en LÖVE de Vector Pinball (dozingcat): 9 mesas originales, física Box2D, L1/R1 flippers. | GPL-3.0 | [zip](../../releases/tag/vector-pinball-v2) |
+| 🦆 [Duck Marines](duck-marines/README.md) | v1 EN + ES | Remake libre de ChuChu Rocket de Tangram Games: guiar patos con flechas a tu submarino contra 3 bots CPU, 20 mapas, eventos y minijuegos. ES traducido por Smok, sin probar aún en hardware. | zlib / CC BY-SA 4.0 | [zips EN+ES](../../releases/tag/duck-marines-v1) |
 
-Todos probados en consola por Smok y publicados en su canal
+Probados en consola por Smok (la ES de Duck Marines, de momento solo en Oracle) y publicados en su canal
 [@smok008](https://t.me/smok008) (Not Tetris 2 lo publicó él mismo).
 En juegos simples se respeta el idioma original; Ortho Robot lleva
-menús en español.
+menús en español y Duck Marines tiene versión ES completa.
 
 ## 📦 Instalación
 

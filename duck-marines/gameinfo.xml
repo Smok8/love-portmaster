@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./DuckMarines.sh</path>
+    <name>Duck Marines</name>
+    <desc>Remake libre de ChuChu Rocket de Tangram Games: guía los patos a tu submarino con flechas y desvía a los depredadores. Tú contra 3 bots CPU, 20 mapas, eventos y minijuegos.</desc>
+    <releasedate>20130101T000000</releasedate>
+    <developer>Tangram Games</developer>
+    <publisher>Port</publisher>
+    <genre>Arcade</genre>
+    <image>./duckmarines/cover.png</image>
+  </game>
+</gameList>
