@@ -18,7 +18,7 @@ licencia clara no se publican.
 |---|---|---|---|
 | ![Lady Bug](screenshots/ladybug.jpg) | ![Not Tetris 2](screenshots/not-tetris-2.png) | ![Ortho Robot](screenshots/ortho-robot.png) | ![Sienna](screenshots/sienna.png) |
 | ![NEON PHASE](screenshots/neon-phase.png) | ![FLASH-BLIP](screenshots/flash-blip.png) | ![UltraBugs](screenshots/ultrabugs.png) | ![Vector Pinball](screenshots/vector-pinball.png) |
-| ![Duck Marines](screenshots/duck-marines.png) | ![Cavern](screenshots/cavern.png) | | |
+| ![Duck Marines](screenshots/duck-marines.png) | ![Cavern](screenshots/cavern.png) | | | EN: [descarga](https://github.com/Smok8/love-portmaster/releases/download/cavern-v2-en/cavern-portmaster-v2-en.zip) · [release EN](https://github.com/Smok8/love-portmaster/releases/tag/cavern-v2-en) |
 
 ## 🎮 Los juegos
 
