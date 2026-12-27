@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Cavern.sh</path>
+    <name>Cavern</name>
+    <desc>Aventura con jetpack en cuevas, en español y twin-stick: 28 salas, tres armas, buceo y jefe final.</desc>
+    <releasedate>20261227T000000</releasedate>
+    <developer>Kyle Schaub</developer>
+    <publisher>Port</publisher>
+    <genre>Action</genre>
+    <image>./cavern/cover.png</image>
+  </game>
+</gameList>
