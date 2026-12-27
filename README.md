@@ -24,14 +24,14 @@ licencia clara no se publican.
 
 | Juego | Versión | Qué es | Licencia | Descarga |
 |---|---|---|---|---|
-| [Lady Bug](ladybug/README.md) | v2 | Remake del arcade de laberinto de 1981: puertas giratorias, EXTRA/SPECIAL y corazones multiplicadores. | MIT | [zip](../../releases/tag/ladybug-v2) |
-| [Not Tetris 2](not-tetris-2/README.md) | v2 | Tetris con física Box2D de Stabyourself: piezas que rotan libre y se apilan torcidas. | MIT | [zip](../../releases/tag/not-tetris-2-v2) |
-| [Ortho Robot](ortho-robot/README.md) | v1 | Puzzle de perspectiva de Stabyourself, 16 niveles, menús en español. | MIT | [zip](../../releases/tag/ortho-robot-v1) |
-| [Sienna](sienna/README.md) | v1 | Plataformas de un botón de Simon Larsen: la gata corre sola, tú saltas. En consola la B del sur es el botón principal (salto/confirmar). | zlib / CC BY-NC | [zip](../../releases/tag/sienna-v1) |
-| [NEON PHASE](neon-phase/README.md) | v1.1 | Plataformas de exploración cortito de Eevee y GlitchedPuppet, con Chip. | ISC / CC BY-SA 4.0 | [zip](../../releases/tag/neon-phase-v1.1) |
-| [FLASH-BLIP](flash-blip/README.md) | v1 | Esquiva geométrica de plinkr: Endless y Arcade de 100 niveles. | MIT | [zip](../../releases/tag/flash-blip-v1) |
-| [UltraBugs](ultrabugs/README.md) | v1 | Táctica por turnos contra bichos gigantes, cursor virtual con mando. | GPLv3 / CC BY-NC-SA 4.0 | [zip](../../releases/tag/ultrabugs-v1) |
-| [Vector Pinball](vector-pinball/README.md) | v2 | Recreación en LÖVE de Vector Pinball (dozingcat): 9 mesas originales, física Box2D, L1/R1 flippers. | GPL-3.0 | [zip](../../releases/tag/vector-pinball-v2) |
+| 🐞 [Lady Bug](ladybug/README.md) | v2 | Remake del arcade de laberinto de 1981: puertas giratorias, EXTRA/SPECIAL y corazones multiplicadores. | MIT | [zip](../../releases/tag/ladybug-v2) |
+| 🧱 [Not Tetris 2](not-tetris-2/README.md) | v2 | Tetris con física Box2D de Stabyourself: piezas que rotan libre y se apilan torcidas. | MIT | [zip](../../releases/tag/not-tetris-2-v2) |
+| 🤖 [Ortho Robot](ortho-robot/README.md) | v1 | Puzzle de perspectiva de Stabyourself, 16 niveles, menús en español. | MIT | [zip](../../releases/tag/ortho-robot-v1) |
+| 🐱 [Sienna](sienna/README.md) | v1 | Plataformas de un botón de Simon Larsen: la gata corre sola, tú saltas. En consola la B del sur es el botón principal (salto/confirmar). | zlib / CC BY-NC | [zip](../../releases/tag/sienna-v1) |
+| 🌙 [NEON PHASE](neon-phase/README.md) | v1.1 | Plataformas de exploración cortito de Eevee y GlitchedPuppet, con Chip. | ISC / CC BY-SA 4.0 | [zip](../../releases/tag/neon-phase-v1.1) |
+| ⚡ [FLASH-BLIP](flash-blip/README.md) | v1 | Esquiva geométrica de plinkr: Endless y Arcade de 100 niveles. | MIT | [zip](../../releases/tag/flash-blip-v1) |
+| 🐛 [UltraBugs](ultrabugs/README.md) | v1 | Táctica por turnos contra bichos gigantes, cursor virtual con mando. | GPLv3 / CC BY-NC-SA 4.0 | [zip](../../releases/tag/ultrabugs-v1) |
+| 🎰 [Vector Pinball](vector-pinball/README.md) | v2 | Recreación en LÖVE de Vector Pinball (dozingcat): 9 mesas originales, física Box2D, L1/R1 flippers. | GPL-3.0 | [zip](../../releases/tag/vector-pinball-v2) |
 | 🦆 [Duck Marines](duck-marines/README.md) | v1 EN + ES | Remake libre de ChuChu Rocket de Tangram Games: guiar patos con flechas a tu submarino contra 3 bots CPU, 20 mapas, eventos y minijuegos. ES traducido por Smok, sin probar aún en hardware. | zlib / CC BY-SA 4.0 | [zips EN+ES](../../releases/tag/duck-marines-v1) |
 | 🕳️ [Cavern](cavern/README.md) | v2 | Aventura/shooter con jetpack de Kyle Schaub: 28 salas, jefe final, tres armas y Aqua Pack, en español y twin-stick. | MIT / CC BY-NC-ND 4.0 | [zip](../../releases/tag/cavern-v2) |
 
